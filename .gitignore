@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+backend/data/
+node_modules/
+dist/
+.env
+.DS_Store
+frontend/test-results/
+frontend/playwright-report/
+frontend/.impeccable/
+.cursor/
