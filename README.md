@@ -1,5 +1,8 @@
 # Aegis HK
 
+[![CI](https://github.com/clarkwei-101/aegis-hk/actions/workflows/ci.yml/badge.svg)](https://github.com/clarkwei-101/aegis-hk/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **AI-native deception disruption for Hong Kong** — a decoy-persona engine that actively engages fraudsters on their own channels, extracts their operational payload (mule accounts, FPS identifiers, crypto wallets, live phishing domains), and delivers it as verifiable, tamper-evident intelligence to the Police's Anti-Deception Coordination Centre, telecom operators and banks.
 
 This repository is the **CCMF MVP**: a working, self-contained, offline-capable demonstration of the core loop.
